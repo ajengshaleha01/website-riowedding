@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Orange",
+  "version": 2,
+  "settings": {
+    "color": {
+		"palette": [
+			{
+				"color": "#657150",
+				"name": "Accent",
+				"slug": "accent"
+			},
+			{
+				"color": "#D3A43F",
+				"name": "Secaccent",
+				"slug": "secaccent"
+			},
+			{
+				"color": "#E5D1C7",
+				"name": "Thirdaccent",
+				"slug": "thirdaccent"
+			},
+			{
+				"color": "#F1EBE4",
+				"name": "Fourthaccent",
+				"slug": "fourthaccent"
+			},
+			{
+				"color": "#fff",
+				"name": "Background",
+				"slug": "background"
+			},
+			{
+				"color": "#f5fafd",
+				"name": "Fourground",
+				"slug": "fourground"
+			},
+			{
+				"color": "#ebf3ff",
+				"name": "Secbackground",
+				"slug": "secbackground"
+			},
+			{
+				"color": "#000000",
+				"name": "primary",
+				"slug": "primary"
+			},
+			{
+				"color": "#fff",
+				"name": "Secondary",
+				"slug": "secondary"
+			},
+			{
+				"color": "#121212",
+				"name": "tertiary",
+				"slug": "tertiary"
+			}
+		],
+		"gradients": [
+			{
+			"slug": "primary-gradient",
+			"gradient": "linear-gradient(135deg,rgb(80,80,42) 0%,rgba(71,71,71,0.71) 100%);",
+			"name": "Primary Gradient"
+			}
+		]
+    }
+  }
+}
